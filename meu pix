@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Meu PIX 🎉</title>
+  <style>
+    body { font-family: Arial, sans-serif; text-align: center; margin-top: 50px; }
+    .pix-box { padding: 20px; border: 2px solid #333; display: inline-block; border-radius: 10px; }
+    .btn { display: inline-block; margin-top: 10px; padding: 10px 15px; background: #25d366; color: #fff; text-decoration: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h1>🎂 Faça um PIX para mim 🎂</h1>
+  <div class="pix-box">
+    <p><strong>Chave PIX:</strong> (21) 97999-0402</p>
+    <button onclick="copyPix()">Copiar chave</button>
+  </div>
+
+  <script>
+    function copyPix() {
+      navigator.clipboard.writeText('(21) 97999-0402');
+      alert('Chave PIX copiada ✅');
+    }
+  </script>
+</body>
+</html>
